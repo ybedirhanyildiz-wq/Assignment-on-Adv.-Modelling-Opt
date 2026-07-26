@@ -1,0 +1,27 @@
+{
+  "instance": "i02.json",
+  "solution": "solutions\\i02_feasible_gurobi.json",
+  "solver": "Gurobi",
+  "gurobi_version": "13.0.2",
+  "runtime_seconds": 0.280272199997853,
+  "solver_status": 2,
+  "solver_status_name": "OPTIMAL",
+  "solution_count": 9,
+  "best_bound": -3285.0,
+  "model_objective_without_optional_constant": -3135.0,
+  "mip_gap": 0.04784688995215311,
+  "scheduled_patients": 37,
+  "total_patients": 37,
+  "feasible": true,
+  "validator_equivalent_objective": 1944,
+  "soft_raw": {
+    "room_mixed_age": 12,
+    "room_nurse_skill": 76,
+    "continuity_of_care": 269,
+    "nurse_eccessive_workload": 14,
+    "open_operating_theater": 14,
+    "surgeon_transfer": 6,
+    "patient_delay": 123,
+    "unscheduled_optional": 0
+  }
+}

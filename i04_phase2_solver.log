@@ -1,0 +1,212 @@
+Set parameter Username
+Set parameter LicenseID to value 2818775
+Academic license - for non-commercial use only - expires 2027-05-06
+Set parameter Threads to value 1
+Set parameter OutputFlag to value 1
+Set parameter NodefileStart to value 0.1
+Set parameter NodefileDir to value "C:\Users\derba\Desktop\Ders NotlarÄ±\ADVANCED Optimization\Group Assignment\TASK_2\gurobi_nodefiles"
+Set parameter Method to value 1
+Set parameter NodeMethod to value 1
+Set parameter PreSparsify to value 1
+Set parameter TimeLimit to value 1e+100
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 1 threads
+
+Non-default parameters:
+Method  1
+NodefileStart  0.1
+NodeMethod  1
+PreSparsify  1
+Threads  1
+
+Optimize a model with 958010 rows, 247476 columns and 2738378 nonzeros (Min)
+Model fingerprint: 0x9a46bfde
+Model has 0 linear objective coefficients
+Variable types: 588 continuous, 246888 integer (246860 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 2e+00]
+  RHS range        [1e+00, 7e+02]
+
+Presolve removed 401609 rows and 102404 columns (presolve time = 5s)...
+Presolve removed 401767 rows and 102553 columns (presolve time = 10s)...
+Presolve removed 401767 rows and 102553 columns (presolve time = 15s)...
+Presolve removed 401898 rows and 102569 columns (presolve time = 20s)...
+Presolve removed 401898 rows and 102569 columns (presolve time = 25s)...
+Presolve removed 401904 rows and 102575 columns (presolve time = 30s)...
+Presolve removed 402857 rows and 102771 columns (presolve time = 35s)...
+Presolve removed 402878 rows and 102864 columns (presolve time = 40s)...
+Sparsify removed 27824 nonzeros (2%)
+Presolve removed 402901 rows and 102379 columns
+Presolve time: 41.65s
+Presolved: 555109 rows, 145097 columns, 1409885 nonzeros
+Variable types: 28 continuous, 145069 integer (144712 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   1.927500e+02   0.000000e+00     46s
+    2485    5.4755401e-05   1.627296e+03   0.000000e+00     51s
+    3560    6.4690868e-05   1.216360e+02   0.000000e+00     56s
+    4540    6.7681225e-05   1.982667e+01   0.000000e+00     61s
+    4603    0.0000000e+00   0.000000e+00   0.000000e+00     62s
+
+Root relaxation: objective 0.000000e+00, 4603 iterations, 16.31 seconds (3.69 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0  934          -    0.00000      -     -  104s
+     0     0    0.00000    0  945          -    0.00000      -     -  154s
+     0     0    0.00000    0  934          -    0.00000      -     -  169s
+     0     0    0.00000    0 1013          -    0.00000      -     -  201s
+     0     0    0.00000    0 1013          -    0.00000      -     -  315s
+     0     0    0.00000    0 1226          -    0.00000      -     -  341s
+     0     0    0.00000    0 1281          -    0.00000      -     -  403s
+     0     0    0.00000    0 1122          -    0.00000      -     -  566s
+     0     0    0.00000    0 1569          -    0.00000      -     -  635s
+     0     0    0.00000    0 1658          -    0.00000      -     -  852s
+     0     0    0.00000    0 1507          -    0.00000      -     -  946s
+     0     0    0.00000    0 2448          -    0.00000      -     - 1346s
+     0     0    0.00000    0 2078          -    0.00000      -     - 1588s
+     0     0    0.00000    0 2394          -    0.00000      -     - 2087s
+     0     0    0.00000    0 2392          -    0.00000      -     - 2094s
+H    0     0                       0.0000000    0.00000  0.00%     - 2699s
+     0     0    0.00000    0 2392    0.00000    0.00000  0.00%     - 2699s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 149
+  Implied bound: 27
+  Clique: 70
+  MIR: 246
+  Flow cover: 12
+  GUB cover: 14
+  Zero half: 87
+  RLT: 1090
+  Relax-and-lift: 53
+  BQP: 361
+
+Explored 1 nodes (245829 simplex iterations) in 2699.80 seconds (709.65 work units)
+Thread count was 1 (of 12 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+Set parameter MIPGap to value 0.01
+Set parameter TimeLimit to value 300
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  300
+MIPGap  0.01
+Method  1
+NodefileStart  0.1
+NodeMethod  1
+PreSparsify  1
+Threads  1
+
+Optimize a model with 958010 rows, 247476 columns and 2738378 nonzeros (Min)
+Model fingerprint: 0x51fbbb28
+Model has 88486 linear objective coefficients
+Variable types: 588 continuous, 246888 integer (246860 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 3e+02]
+  Bounds range     [1e+00, 2e+00]
+  RHS range        [1e+00, 7e+02]
+
+Loaded user MIP start with objective 9146
+MIP start from previous solve produced solution with objective 8146 (2.06s)
+Loaded MIP start from previous solve with objective 8146
+Processed MIP start in 2.20 seconds (0.39 work units)
+
+Presolve removed 400215 rows and 101838 columns (presolve time = 5s)...
+Presolve removed 400389 rows and 102003 columns (presolve time = 10s)...
+Presolve removed 400391 rows and 102003 columns (presolve time = 15s)...
+Presolve removed 400512 rows and 102003 columns (presolve time = 20s)...
+Presolve removed 400522 rows and 102013 columns (presolve time = 25s)...
+Presolve removed 400525 rows and 102016 columns (presolve time = 30s)...
+Presolve removed 401751 rows and 102016 columns (presolve time = 35s)...
+Presolve removed 401753 rows and 102016 columns (presolve time = 40s)...
+Sparsify removed 27785 nonzeros (2%)
+Presolve removed 401753 rows and 101528 columns
+Presolve time: 41.31s
+Presolved: 556257 rows, 145948 columns, 1424753 nonzeros
+Found heuristic solution: objective 8066.0000000
+Variable types: 28 continuous, 145920 integer (145069 binary)
+Found heuristic solution: objective 7986.0000000
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.4000000e+01   2.255000e+02   0.000000e+00     48s
+    2049    7.2026524e+02   3.420314e+03   0.000000e+00     50s
+    3871    7.2071334e+02   5.716459e+03   0.000000e+00     55s
+    5796    7.3323215e+02   7.803538e+03   0.000000e+00     60s
+    8491    9.4021211e+02   5.518559e+03   0.000000e+00     65s
+   10031    9.5976951e+02   1.341960e+03   0.000000e+00     70s
+   11181    9.6507105e+02   3.207505e+04   0.000000e+00     77s
+   11916    1.0504552e+03   2.348630e+05   0.000000e+00     83s
+   12296    1.0596530e+03   3.529813e+04   0.000000e+00     86s
+   12981    1.0619916e+03   1.862413e+04   0.000000e+00     91s
+   13581    1.0619934e+03   1.885798e+04   0.000000e+00     97s
+   13871    1.0620174e+03   3.279223e+04   0.000000e+00    100s
+   14481    1.0620442e+03   6.608091e+03   0.000000e+00    106s
+   15171    1.0630803e+03   7.595762e+02   0.000000e+00    112s
+   15501    1.0630803e+03   5.131972e+02   0.000000e+00    115s
+   15866    1.0630798e+03   0.000000e+00   0.000000e+00    118s
+
+Root relaxation: objective 1.063080e+03, 15866 iterations, 70.98 seconds (15.23 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1063.07985    0 1759 7986.00000 1063.07985  86.7%     -  158s
+H    0     0                    7591.0000000 1063.07985  86.0%     -  163s
+H    0     0                    7419.0000000 1063.07985  85.7%     -  169s
+H    0     0                    7341.0000000 1063.07985  85.5%     -  170s
+H    0     0                    7123.0000000 1063.07985  85.1%     -  171s
+H    0     0                    7115.0000000 1063.07985  85.1%     -  171s
+H    0     0                    7101.0000000 1063.07985  85.0%     -  171s
+H    0     0                    6885.0000000 1063.07985  84.6%     -  172s
+H    0     0                    6874.0000000 1063.07985  84.5%     -  172s
+H    0     0                    6865.0000000 1063.07985  84.5%     -  173s
+H    0     0                    6644.0000000 1063.07985  84.0%     -  173s
+     0     0          -    0      6644.00000 1063.07985  84.0%     -  300s
+
+Cutting planes:
+  Gomory: 4
+  Cover: 93
+  Implied bound: 18
+  Clique: 6
+  MIR: 632
+  StrongCG: 7
+  Flow cover: 25
+  GUB cover: 12
+  Zero half: 335
+  RLT: 2724
+  Relax-and-lift: 41
+  BQP: 1068
+
+Explored 1 nodes (37101 simplex iterations) in 300.49 seconds (77.60 work units)
+Thread count was 1 (of 12 available processors)
+
+Solution count 10: 6644 6865 6874 ... 7591
+
+Time limit reached
+Best objective 6.644000000000e+03, best bound 1.064000000000e+03, gap 83.9856%
+
+--- IHTP solve summary ---
+Output file: solutions\solution_i04_optimized.json
+Phase-1 runtime: 2699.88 seconds
+Phase-2 runtime: 300.66 seconds
+Weighted IHTC cost: 6644.0000
+Final relative MIP gap: 0.839856

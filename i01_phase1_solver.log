@@ -1,0 +1,47 @@
+Set parameter Username
+Set parameter LicenseID to value 2818775
+Academic license - for non-commercial use only - expires 2027-05-06
+Set parameter Threads to value 1
+Set parameter OutputFlag to value 1
+Set parameter NodefileStart to value 0.1
+Set parameter NodefileDir to value "C:\Users\derba\Desktop\Ders NotlarÄ±\ADVANCED Optimization\Group Assignment\TASK_2\gurobi_nodefiles"
+Set parameter Method to value 1
+Set parameter NodeMethod to value 1
+Set parameter PreSparsify to value 1
+Set parameter TimeLimit to value 1e+100
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 1 threads
+
+Non-default parameters:
+Method  1
+NodefileStart  0.1
+NodeMethod  1
+PreSparsify  1
+Threads  1
+
+Optimize a model with 137644 rows, 36753 columns and 406199 nonzeros (Min)
+Model fingerprint: 0x01d40949
+Model has 0 linear objective coefficients
+Variable types: 272 continuous, 36481 integer (36467 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 2e+00]
+  RHS range        [1e+00, 7e+02]
+
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.15 seconds (0.02 work units)
+Thread count was 1 (of 12 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+--- IHTP solve summary ---
+Output file: solutions\solution_i01.json
+Phase-1 runtime: 0.17 seconds
+Only Phase 1 was executed; output is hard-feasible but not soft-optimized.

@@ -1,0 +1,134 @@
+Room r1 is age-mixed 1/2 on day 13
+Room r2 is age-mixed 1/2 on day 3
+Room r2 is age-mixed 1/2 on day 4
+Room r3 is age-mixed 1/2 on day 11
+Room r3 is age-mixed 1/2 on day 12
+Room r3 is age-mixed 1/2 on day 13
+Nurse n08 is underqualified for patient p12 in room r0 in shift 4 (day1@late)
+Nurse n04 is underqualified for patient p12 in room r0 in shift 6 (day2@early)
+Nurse n04 is underqualified for patient p16 in room r0 in shift 6 (day2@early)
+Nurse n08 is underqualified for patient p12 in room r0 in shift 9 (day3@early)
+Nurse n02 is underqualified for patient p33 in room r0 in shift 18 (day6@early)
+Nurse n02 is underqualified for patient p20 in room r0 in shift 30 (day10@early)
+Nurse n01 is underqualified for patient p41 in room r0 in shift 33 (day11@early)
+Nurse n04 is underqualified for patient p20 in room r0 in shift 37 (day12@late)
+Nurse n08 is underqualified for patient p23 in room r0 in shift 40 (day13@late)
+Nurse n01 is underqualified for patient p34 in room r1 in shift 6 (day2@early)
+Nurse n01 is underqualified for patient p44 in room r1 in shift 6 (day2@early)
+Nurse n02 is underqualified for patient p13 in room r1 in shift 9 (day3@early)
+Nurse n02 is underqualified for patient p14 in room r1 in shift 9 (day3@early)
+Nurse n02 is underqualified for patient p01 in room r1 in shift 33 (day11@early)
+Nurse n00 is underqualified for patient p01 in room r1 in shift 35 (day11@night)
+Nurse n00 is underqualified for patient p39 in room r1 in shift 35 (day11@night)
+Nurse n08 is underqualified for patient p44 in room r1 in shift 37 (day12@late)
+Nurse n08 is underqualified for patient p15 in room r2 in shift 9 (day3@early)
+Nurse n08 is underqualified for patient p35 in room r2 in shift 9 (day3@early)
+Nurse n04 is underqualified for patient p15 in room r2 in shift 13 (day4@late)
+Nurse n04 is underqualified for patient p06 in room r2 in shift 31 (day10@late)
+Nurse n01 is underqualified for patient p28 in room r2 in shift 33 (day11@early)
+Nurse n02 is underqualified for occupant a2 in room r3 in shift 1 (day0@late)
+Nurse n04 is underqualified for occupant a2 in room r3 in shift 6 (day2@early)
+Nurse n02 is underqualified for patient p36 in room r3 in shift 9 (day3@early)
+Nurse n02 is underqualified for patient p19 in room r3 in shift 12 (day4@early)
+Nurse n04 is underqualified for patient p02 in room r3 in shift 31 (day10@late)
+3 distinct nurses for occupant a0
+3 distinct nurses for occupant a1
+5 distinct nurses for occupant a2
+6 distinct nurses for patient p01
+7 distinct nurses for patient p02
+4 distinct nurses for patient p06
+6 distinct nurses for patient p10
+6 distinct nurses for patient p12
+5 distinct nurses for patient p13
+5 distinct nurses for patient p14
+5 distinct nurses for patient p15
+6 distinct nurses for patient p16
+5 distinct nurses for patient p19
+6 distinct nurses for patient p20
+3 distinct nurses for patient p21
+3 distinct nurses for patient p23
+4 distinct nurses for patient p24
+4 distinct nurses for patient p26
+4 distinct nurses for patient p28
+6 distinct nurses for patient p33
+5 distinct nurses for patient p34
+6 distinct nurses for patient p35
+4 distinct nurses for patient p36
+3 distinct nurses for patient p38
+5 distinct nurses for patient p39
+6 distinct nurses for patient p41
+3 distinct nurses for patient p42
+5 distinct nurses for patient p43
+8 distinct nurses for patient p44
+Excessive workload  2 for nurse n01 in shift 14 (day4@night)
+Excessive workload  1 for nurse n02 in shift 9 (day3@early)
+Excessive workload  2 for nurse n06 in shift 40 (day13@late)
+Excessive workload  1 for nurse n07 in shift 32 (day10@night)
+Operating theater t0 is open on day 3
+Operating theater t0 is open on day 11
+Operating theater t0 is open on day 13
+Operating theater t1 is open on day 1
+Operating theater t1 is open on day 2
+Operating theater t1 is open on day 7
+Operating theater t1 is open on day 8
+Operating theater t1 is open on day 9
+Patient p01 has been delayed for 9 days
+Patient p02 has been delayed for 4 days
+Patient p06 has been delayed for 7 days
+Patient p10 has been delayed for 5 days
+Patient p15 has been delayed for 2 days
+Patient p19 has been delayed for 1 days
+Patient p20 has been delayed for 1 days
+Patient p21 has been delayed for 10 days
+Patient p23 has been delayed for 11 days
+Patient p24 has been delayed for 9 days
+Patient p26 has been delayed for 6 days
+Patient p28 has been delayed for 10 days
+Patient p34 has been delayed for 1 days
+Patient p36 has been delayed for 2 days
+Patient p38 has been delayed for 12 days
+Patient p39 has been delayed for 10 days
+Patient p42 has been delayed for 12 days
+Patient p43 has been delayed for 6 days
+Patient p44 has been delayed for 1 days
+Elective patient p00 is unscheduled
+Elective patient p03 is unscheduled
+Elective patient p04 is unscheduled
+Elective patient p05 is unscheduled
+Elective patient p07 is unscheduled
+Elective patient p08 is unscheduled
+Elective patient p09 is unscheduled
+Elective patient p11 is unscheduled
+Elective patient p17 is unscheduled
+Elective patient p18 is unscheduled
+Elective patient p22 is unscheduled
+Elective patient p25 is unscheduled
+Elective patient p27 is unscheduled
+Elective patient p29 is unscheduled
+Elective patient p30 is unscheduled
+Elective patient p31 is unscheduled
+Elective patient p32 is unscheduled
+Elective patient p37 is unscheduled
+Elective patient p40 is unscheduled
+VIOLATIONS: 
+RoomGenderMix.....................0
+PatientRoomCompatibility..........0
+SurgeonOvertime...................0
+OperatingTheaterOvertime..........0
+MandatoryUnscheduledPatients......0
+AdmissionDay......................0
+RoomCapacity......................0
+NursePresence.....................0
+UncoveredRoom.....................0
+Total violations = 0
+
+COSTS (weight X cost): 
+RoomAgeMix............................30 (  5 X   6)
+RoomSkillLevel.......................135 (  5 X  27)
+ContinuityOfCare.....................705 (  5 X 141)
+ExcessiveNurseWorkload................30 (  5 X   6)
+OpenOperatingTheater.................400 ( 50 X   8)
+SurgeonTransfer........................0 (  1 X   0)
+PatientDelay........................1785 ( 15 X 119)
+ElectiveUnscheduledPatients.........7600 (400 X  19)
+Total cost = 10685

@@ -1,0 +1,67 @@
+Set parameter Username
+Set parameter LicenseID to value 2818775
+Academic license - for non-commercial use only - expires 2027-05-06
+Set parameter Threads to value 1
+Set parameter OutputFlag to value 1
+Set parameter NodefileStart to value 0.1
+Set parameter NodefileDir to value "C:\Users\derba\Desktop\Ders NotlarÄ±\ADVANCED Optimization\Group Assignment\TASK_2\gurobi_nodefiles"
+Set parameter Method to value 1
+Set parameter NodeMethod to value 1
+Set parameter PreSparsify to value 1
+Set parameter TimeLimit to value 1e+100
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 1 threads
+
+Non-default parameters:
+Method  1
+NodefileStart  0.1
+NodeMethod  1
+PreSparsify  1
+Threads  1
+
+Optimize a model with 192654 rows, 51357 columns and 573996 nonzeros (Min)
+Model fingerprint: 0x59627c27
+Model has 0 linear objective coefficients
+Variable types: 264 continuous, 51093 integer (51079 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 2e+00]
+  RHS range        [1e+00, 7e+02]
+
+Presolve removed 85726 rows and 22500 columns (presolve time = 5s)...
+Presolve removed 87053 rows and 22875 columns (presolve time = 10s)...
+Sparsify removed 12501 nonzeros (4%)
+Presolve removed 87053 rows and 22632 columns
+Presolve time: 12.40s
+Presolved: 105601 rows, 28725 columns, 272876 nonzeros
+Variable types: 7 continuous, 28718 integer (28524 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   3.650000e+01   0.000000e+00     14s
+     674    0.0000000e+00   0.000000e+00   0.000000e+00     14s
+
+Root relaxation: objective 0.000000e+00, 674 iterations, 0.60 seconds (0.14 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0  209          -    0.00000      -     -   16s
+H    0     0                       0.0000000    0.00000  0.00%     -   18s
+
+Explored 1 nodes (1556 simplex iterations) in 18.24 seconds (6.31 work units)
+Thread count was 1 (of 12 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+--- IHTP solve summary ---
+Output file: solutions\solution_i03.json
+Phase-1 runtime: 18.26 seconds
+Only Phase 1 was executed; output is hard-feasible but not soft-optimized.

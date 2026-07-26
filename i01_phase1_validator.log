@@ -1,0 +1,58 @@
+Nurse n02 is underqualified for occupant a1 in room r0 in shift 0 (day0@early)
+Nurse n03 is underqualified for occupant a2 in room r0 in shift 2 (day0@night)
+Nurse n05 is underqualified for occupant a1 in room r0 in shift 3 (day1@early)
+Nurse n05 is underqualified for occupant a2 in room r0 in shift 3 (day1@early)
+Nurse n07 is underqualified for occupant a0 in room r3 in shift 0 (day0@early)
+3 distinct nurses for occupant a0
+6 distinct nurses for occupant a1
+6 distinct nurses for occupant a2
+Elective patient p00 is unscheduled
+Elective patient p01 is unscheduled
+Elective patient p02 is unscheduled
+Elective patient p03 is unscheduled
+Elective patient p04 is unscheduled
+Elective patient p05 is unscheduled
+Elective patient p06 is unscheduled
+Elective patient p07 is unscheduled
+Elective patient p08 is unscheduled
+Elective patient p09 is unscheduled
+Elective patient p10 is unscheduled
+Elective patient p11 is unscheduled
+Elective patient p12 is unscheduled
+Elective patient p13 is unscheduled
+Elective patient p14 is unscheduled
+Elective patient p15 is unscheduled
+Elective patient p16 is unscheduled
+Elective patient p17 is unscheduled
+Elective patient p18 is unscheduled
+Elective patient p19 is unscheduled
+Elective patient p20 is unscheduled
+Elective patient p21 is unscheduled
+Elective patient p22 is unscheduled
+Elective patient p23 is unscheduled
+Elective patient p24 is unscheduled
+Elective patient p25 is unscheduled
+Elective patient p26 is unscheduled
+Elective patient p27 is unscheduled
+VIOLATIONS: 
+RoomGenderMix.....................0
+PatientRoomCompatibility..........0
+SurgeonOvertime...................0
+OperatingTheaterOvertime..........0
+MandatoryUnscheduledPatients......0
+AdmissionDay......................0
+RoomCapacity......................0
+NursePresence.....................0
+UncoveredRoom.....................0
+Total violations = 0
+
+COSTS (weight X cost): 
+RoomAgeMix.............................0 (  5 X   0)
+RoomSkillLevel........................60 ( 10 X   6)
+ContinuityOfCare......................15 (  1 X  15)
+ExcessiveNurseWorkload.................0 ( 10 X   0)
+OpenOperatingTheater...................0 ( 30 X   0)
+SurgeonTransfer........................0 ( 10 X   0)
+PatientDelay...........................0 ( 10 X   0)
+ElectiveUnscheduledPatients.........9800 (350 X  28)
+Total cost = 9875
