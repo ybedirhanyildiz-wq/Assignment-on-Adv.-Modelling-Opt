@@ -1,0 +1,23 @@
+{
+  "instance": "i09.json",
+  "initial_solution": "C:\\Users\\derba\\Desktop\\Ders Notlar\u0131\\ADVANCED Optimization\\Group Assignment\\TASK_2\\results_gurobi\\i09\\i09_feasible_gurobi.json",
+  "improved_solution": "C:\\Users\\derba\\Desktop\\Ders Notlar\u0131\\ADVANCED Optimization\\Group Assignment\\TASK_2\\results_gurobi\\i09\\i09_improved_gurobi_sa.json",
+  "feasible": true,
+  "objective": 8795,
+  "soft_raw": {
+    "room_mixed_age": 90,
+    "room_nurse_skill": 171,
+    "continuity_of_care": 534,
+    "nurse_eccessive_workload": 204,
+    "open_operating_theater": 23,
+    "surgeon_transfer": 6,
+    "patient_delay": 252,
+    "unscheduled_optional": 2
+  },
+  "runtime_seconds": 387.4694122999972,
+  "accepted_moves": 5888.0,
+  "feasible_candidates": 18685.0,
+  "initial_objective": 9197.0,
+  "final_objective": 8795.0,
+  "improvement": 402.0
+}
